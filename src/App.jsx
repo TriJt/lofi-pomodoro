@@ -232,7 +232,10 @@ export default function App() {
   else phaseText = <>Nghỉ dài</>;
 
   return (
-    <div className="wrap">
+    <>
+      <video className="bg-video" autoPlay loop muted playsInline src="/videos/background.mp4" />
+      <div className="bg-overlay" />
+      <div className="wrap">
       <h1 className="brand">🎧 Lofi Focus</h1>
       <p className="tagline">Pomodoro cùng nhạc lofi của riêng bạn</p>
 
@@ -367,6 +370,7 @@ export default function App() {
           onPause={() => setIsPlaying(false)}
         />
       )}
-    </div>
+      </div>
+    </>
   );
 }
